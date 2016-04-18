@@ -4,3 +4,7 @@ Welcome to the Wiki for this project: Representing MTG data structures and algor
 
 This wiki contains the following sections:
 
+* [Roadmap] (https://github.com/imane-aanna/csMTG/wiki/Roadmap)
+
+
+
