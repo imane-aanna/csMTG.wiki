@@ -34,7 +34,7 @@ In a nutshell, the following guidelines are to be respected in the code:
 
 We will go through different data structures such as tree graph and property tree. These will be considered as building blocks that will add up to reach the final MTG data structure.
 
-### Tree Graph ( [Issues](https://github.com/openalea-incubator/csMTG/issues?labels=architecture&state=open) )
+### Tree Graph ( [Issues](https://github.com/openalea-incubator/csMTG/issues?labels=tree) )
 
 First, we will get interested in representing a tree graph through the following steps:
 
