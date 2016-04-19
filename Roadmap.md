@@ -1,10 +1,27 @@
-This document describes the goals of this project.
+This document describes the goals of this project and the steps followed to reach it.
 
-## Steps
+## Guidelines
 
-In order to conduct this project properly, these steps are to be followed:
-* Represent a basic tree structure in C# (Enable basic operations such as adding new elements).
-* Add specific properties to the tree's vertices.
-* Apply MTG characteristics to the tree.
+### C# language
 
-Each step is expected to last a week, then comes the integration of the new data structures with the already existing project : SiriusQuality.
+[Microsoft Developer Network](https://msdn.microsoft.com/en-us/library/kx37x362.aspx) is a well-documented website which gathers all the information that is needed to get started with C#.
+
+We chose Visual Studio's latest version (2015) that can be downloaded [here](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). It is to note that the free version is called Microsoft Visual Studio Express, so make sure to click on the tab: Express 2015 for Desktop. 
+
+Microsoft Visual Studio is an IDE (Integrated Development Environment) which means that all the development can be done through it since it includes a source code editor, a compiler and a debugger to name a few. Therefore, once you download it, you can start working on your first project !
+
+### C# Style Guide
+links, Cheatsheet
+
+
+### Code documentation
+
+### Unit tests
+
+## MTG data structure
+
+### Tree Graph
+
+### Property Tree
+
+### MTG
