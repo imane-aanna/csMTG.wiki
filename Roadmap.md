@@ -11,7 +11,6 @@ Microsoft Visual Studio is an IDE (Integrated Development Environment) which mea
 We chose Visual Studio's latest version (2015) that can be downloaded [here](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). It is to note that the free version is called Microsoft Visual Studio Express, so make sure to click on the tab: Visual Studio 2015, then on: Express 2015 for Desktop. 
 
 ### C# Style Guide
-links, Cheatsheet
 
 Once again, Microsoft Developer Network's website provides information on Framework Design Guidelines [here](https://msdn.microsoft.com/en-us/library/ms229042%28v=vs.110%29.aspx). Since we are interested in the naming guidelines, we can directly get to [this page](https://msdn.microsoft.com/en-us/library/ms229002%28v=vs.110%29.aspx).
 
@@ -33,7 +32,16 @@ In a nutshell, the following guidelines are to be respected in the code:
 
 ## MTG data structure
 
-### Tree Graph
+We will go through different data structures such as tree graph and property tree. These will be considered as building blocks that will add up to reach the final MTG data structure.
+
+### Tree Graph ( [Issues](https://github.com/openalea-incubator/csMTG/issues?labels=architecture&state=open) )
+
+First, we will get interested in representing a tree graph through the following steps:
+
+1. Write the corresponding code.
+2. Test if the tree is indeed created and that elementary operations can be made.
+3. Document the code.
+4. Provide an example.
 
 ### Property Tree
 
