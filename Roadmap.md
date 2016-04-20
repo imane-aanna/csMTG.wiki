@@ -25,6 +25,14 @@ In a nutshell, the following guidelines are to be respected in the code:
 * Parameters are named using camelCasing. Their name should be relevant and should neither be an abbreviation (for readability purposes) nor be prefixed with their type.
 * The name of a derived class should end with the name of the base class. For example: we can clearly understand that _ArgumentOutOfRange**Exception**_ inherits from _Exception_.
 
+###### Comments
+
+All methods are preceded by comments in this format:
+* ///
+* < summary> < /summary> : To briefly describe what the method does.
+* < param name="name"> < /param> : To describe the parameters used in the method.
+* < returns> < /returns> : To describe what the method returns.
+
 
 ### Code documentation
 
